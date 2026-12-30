@@ -5,3 +5,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
 /* Featured project hierarchy */
 .project-featured-secondary{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}.project-featured-secondary .project-art{height:300px}.project-featured-secondary .project-content{padding:2px 1px}@media(max-width:760px){.project-featured-secondary{grid-template-columns:1fr;gap:22px}.project-featured-secondary .project-art{height:260px}}@media(max-width:520px){.project-featured-secondary .project-art{height:235px}}
+
+
+/* ELION concept artwork — intentionally typographic, not a product render */
+.elion-concept{position:relative;width:230px;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#303a35}
+.elion-concept strong{font:400 47px/.95 var(--serif);letter-spacing:.09em;z-index:1}
+.elion-concept small{font-size:7px;letter-spacing:.16em;color:#6f7c70;z-index:1}
+.elion-orbit{position:absolute;width:185px;height:90px;border:1px solid #9eac9d;border-radius:50%;transform:rotate(-24deg)}
+.elion-orbit:before,.elion-orbit:after{content:"";position:absolute;border:1px solid #c1cbbd;border-radius:50%;inset:-19px 23px;transform:rotate(48deg)}
+.elion-orbit:after{inset:-19px 23px;transform:rotate(-48deg)}
+.project-card .project-content .text-link+.text-link{margin-left:18px}
+@media(max-width:520px){.elion-concept{transform:scale(.88)}.project-card .project-content .text-link+.text-link{margin-left:12px}}
