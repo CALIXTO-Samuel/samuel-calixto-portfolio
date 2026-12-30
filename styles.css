@@ -140,3 +140,10 @@ body{font-size:14px;line-height:1.75}
  .footer-inner{padding-block:20px;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+@media(max-width:680px){
+ .main-nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:20px;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}
+ .main-nav.open{display:flex}
+ .menu-toggle{display:block}
+ .header-link{margin-left:auto;margin-right:18px}
+}
