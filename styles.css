@@ -16,3 +16,5 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .elion-orbit:after{inset:-19px 23px;transform:rotate(-48deg)}
 .project-card .project-content .text-link+.text-link{margin-left:18px}
 @media(max-width:520px){.elion-concept{transform:scale(.88)}.project-card .project-content .text-link+.text-link{margin-left:12px}}
+
+.art-datacore{background:#e7e9e5}.datacore-graphic{transform:rotate(12deg) scale(1.08)}.datacore-graphic i:nth-child(3n){background:#aab9ad}
