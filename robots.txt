@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://calixto-samuel.github.io/samuel-calixto-portfolio/sitemap.xml
