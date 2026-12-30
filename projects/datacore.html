@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DATACORE is a planned integrated engineering platform for energy, thermal systems, water, acoustic control and infrastructure monitoring.">
+<meta name="theme-color" content="#f5f4f0"><title>DATACORE — Samuel Calixto</title>
+<link rel="stylesheet" href="../project.css">
+<style>
+.dc-note{border-left:2px solid #987653;padding:13px 17px;background:#eeede7;color:#66695f;font-size:11px;line-height:1.8;margin:24px 0 0}
+.dc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0 38px}
+.dc-card{border:1px solid var(--line);padding:18px 17px;min-height:132px}
+.dc-card small,.dc-step small{display:block;font-size:8px;letter-spacing:.13em;color:var(--accent);margin-bottom:8px}
+.dc-card strong{font:400 18px var(--serif)}
+.dc-card p,.dc-step p{font-size:11px;color:var(--muted);line-height:1.75;margin:8px 0 0}
+.dc-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 38px}
+.dc-step{border-top:1px solid var(--line);padding:12px 10px 0 0}
+.dc-step strong{font-size:11px;font-weight:600}
+.dc-layer{border:1px solid var(--line);padding:15px 17px;margin:9px 0}
+.dc-layer strong{font-size:12px}.dc-layer p{margin:5px 0 0}
+@media(max-width:650px){.dc-grid{grid-template-columns:1fr;gap:9px}.dc-card{min-height:0}.dc-flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}}
+</style></head>
+<body>
+<header class="header wrap"><a class="brand" href="../index.html">SC<span>.</span></a><a href="../index.html#work">← Back to selected work</a></header>
+<main class="wrap">
+<a class="back" href="../index.html#work">← ALL PROJECTS</a>
+<p class="eyebrow">INTEGRATED ENGINEERING / CONCEPT</p>
+<h1 class="title">DATACORE</h1>
+<p class="lead">A planned integrated engineering platform designed to monitor, analyse and coordinate interconnected energy, thermal, water and infrastructure systems — turning operational data into a clearer basis for engineering decisions.</p>
+<div class="meta"><span>PERSONAL PROJECT</span><span>STAGE: CONCEPT & TECHNICAL PLANNING</span><span>INTEGRATED SYSTEMS</span></div>
+<div class="content"><div><h2>Overview</h2><p class="dc-note">DATACORE is currently in concept and technical planning. The architecture and modules described here represent the intended design, not a completed platform. No industrial deployment, validated performance, operational prototype or measured efficiency gains are claimed.</p></div><div>
+<h2>The central idea</h2>
+<p>DATACORE is conceived as one coordinated platform for systems that are often designed and monitored separately. Energy use, cooling demand, water circulation, thermal recovery, acoustic conditions and supporting infrastructure can influence one another. Treating each area in isolation can hide dependencies, trade-offs and opportunities.</p>
+<p>The project aims to bring these domains into a shared engineering context. A central core would receive and organize information from the modules, maintain the system's operating context and support analysis across the whole installation. The goal is not simply to display measurements, but to help explain how operating conditions relate and what may require attention.</p>
+<h2>Proposed architecture</h2>
+<p>The current architecture is organized into five cooperating layers. Their boundaries and implementation details remain part of the technical specification.</p>
+<div class="dc-layer"><strong>01 / Physical systems and interfaces</strong><p>Equipment, sensors, meters and controlled components that produce or receive real-world signals. Instrument compatibility and safe electrical or mechanical interfaces must be established for each installation.</p></div>
+<div class="dc-layer"><strong>02 / Data acquisition and validation</strong><p>Collect, timestamp, normalize and check incoming measurements, while identifying missing, implausible or stale data before it is used for analysis.</p></div>
+<div class="dc-layer"><strong>03 / Central DATACORE core</strong><p>Coordinate module information, operating states, rules, events and shared system context. It is intended to provide a consistent view rather than leave each module operating as an isolated tool.</p></div>
+<div class="dc-layer"><strong>04 / Digital Twin and engineering analysis</strong><p>Maintain a structured representation of the system and compare observed conditions with models, constraints and expected behaviour. Model accuracy would depend on verified inputs and calibration.</p></div>
+<div class="dc-layer"><strong>05 / Interface, decisions and controlled actions</strong><p>Present status, trends, alerts and recommendations. Any permitted optimization or equipment command would be subject to explicit authorization, operating limits and independent safety protections.</p></div>
+<h2>Six connected modules</h2>
+<p>Each module focuses on a technical domain while sharing relevant information with the central core.</p>
+<div class="dc-grid">
+<div class="dc-card"><small>01 / THERMAL MANAGEMENT</small><strong>THERMOCORE</strong><p>Monitor and analyse thermal conditions and cooling demand, helping relate temperatures, heat loads and equipment operation.</p></div>
+<div class="dc-card"><small>02 / WATER SYSTEMS</small><strong>AQUACYCLE</strong><p>Represent and monitor water circulation and related operating conditions, including flow, use and system-level dependencies.</p></div>
+<div class="dc-card"><small>03 / HEAT RECOVERY</small><strong>THERMAL BRIDGE</strong><p>Explore how available waste heat could be identified, characterized and connected to potential recovery or reuse pathways.</p></div>
+<div class="dc-card"><small>04 / ENERGY MANAGEMENT</small><strong>POWER BUFFER</strong><p>Coordinate energy availability, demand and storage-related information to support more informed operating decisions.</p></div>
+<div class="dc-card"><small>05 / ACOUSTIC CONDITIONS</small><strong>ACOUSTIC SHIELD</strong><p>Monitor and assess acoustic conditions, identifying noise patterns and areas that may require engineering attention.</p></div>
+<div class="dc-card"><small>06 / INFRASTRUCTURE</small><strong>INFRA MONITOR</strong><p>Provide a broader view of infrastructure status, connected equipment and operational conditions across the installation.</p></div>
+</div>
+<h2>Digital Twin and system coordination</h2>
+<p>The proposed Digital Twin is a structured digital representation of the installation and its relationships. It would connect module measurements, equipment states, operating constraints and engineering models so that a change in one area can be considered alongside its effects elsewhere.</p>
+<p>For example, a change in cooling demand could affect electrical consumption, heat rejection and the availability of recoverable thermal energy. DATACORE is intended to make these relationships easier to inspect and compare. A Digital Twin is only as reliable as its data, assumptions and models; it must expose uncertainty rather than imply that every condition is known.</p>
+<h2>Operating approach and safety</h2>
+<div class="dc-flow">
+<div class="dc-step"><small>01 / OBSERVE</small><strong>Monitoring</strong><p>Collect and display measurements, system states and data-quality indicators.</p></div>
+<div class="dc-step"><small>02 / UNDERSTAND</small><strong>Analysis</strong><p>Compare conditions, identify patterns and examine relationships between modules.</p></div>
+<div class="dc-step"><small>03 / EVALUATE</small><strong>Recommendation</strong><p>Present possible adjustments with their assumptions, limits and expected trade-offs.</p></div>
+<div class="dc-step"><small>04 / AUTHORIZE</small><strong>Human approval</strong><p>Require an authorized decision before any action that changes operation.</p></div>
+<div class="dc-step"><small>05 / ACT</small><strong>Controlled optimization</strong><p>Where later implemented and validated, apply only permitted actions within defined limits.</p></div>
+<div class="dc-step"><small>06 / VERIFY</small><strong>Review and record</strong><p>Compare the result with expectations and preserve an auditable operating history.</p></div>
+</div>
+<p>Monitoring and optimization are distinct operating modes. The planned progression is to establish reliable observation first, then introduce recommendations and only later consider authorized control. Independent protections, safe fallback states and manual override must not depend solely on the central software or AI component.</p>
+<h2>Scientific and engineering foundations</h2>
+<p>The project is being developed around established engineering relationships rather than claims of automatic efficiency. Depending on the module and available instrumentation, the technical specification is expected to address energy and mass balances, heat transfer, fluid flow, electrical power and energy, storage behaviour and acoustic measurement.</p>
+<p>Calculations must state their assumptions, units, boundary conditions and measurement uncertainty. For example, a thermal balance must account for heat entering, leaving and accumulating in a system; a pump or fan must be evaluated using both its operating point and electrical input; and any proposed heat recovery must be assessed against temperature levels, flow rates and actual demand. No single equation or sensor reading can establish total system efficiency on its own.</p>
+<h2>Development path</h2>
+<div class="dc-flow">
+<div class="dc-step"><small>01 / DEMONSTRATION</small><strong>DATACORE LAB</strong><p>A small functional demonstration model intended to communicate selected principles and module relationships. It is not an industrial prototype or proof of real-world performance.</p></div>
+<div class="dc-step"><small>02 / ENGINEERING</small><strong>Technical prototype</strong><p>Develop and test selected subsystems, interfaces, measurement methods and engineering models.</p></div>
+<div class="dc-step"><small>03 / VALIDATION</small><strong>Controlled testing</strong><p>Compare measurements with calculations, evaluate reliability and document limitations and safety requirements.</p></div>
+<div class="dc-step"><small>04 / EDGE</small><strong>Local system operation</strong><p>Explore a more complete local monitoring and coordination implementation after the core has been demonstrated and tested.</p></div>
+<div class="dc-step"><small>05 / PILOT</small><strong>Industrial pilot</strong><p>Evaluate the system in a suitably controlled real operational context with qualified oversight.</p></div>
+<div class="dc-step"><small>06 / LONG-TERM VISION</small><strong>DATACORE INDUSTRIAL</strong><p>A possible mature platform direction, dependent on engineering validation, safety review and practical deployment evidence.</p></div>
+</div>
+<h2>Current stage</h2>
+<p>The project is being developed through research, system definition and technical planning. The six modules, central core, layered architecture, Digital Twin concept and staged development path describe the intended direction. They should not be interpreted as completed software, built equipment or verified industrial capability. The next steps are to consolidate the technical specification, review calculations and assumptions, and define a limited demonstration that can be evaluated safely.</p>
+<p class="dc-note">DATACORE LAB is a demonstration model within the broader DATACORE project. It is intended to illustrate selected concepts at a small scale; it does not establish industrial feasibility, certify a design or validate the performance of a full installation.</p>
+</div></div>
+</main>
+<footer class="footer wrap"><span>Samuel Calixto · Portfolio</span><a href="../index.html">Back to home ↗</a><span>© 2026</span></footer>
+</body></html>
