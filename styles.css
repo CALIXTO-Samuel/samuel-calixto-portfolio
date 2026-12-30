@@ -2,3 +2,6 @@
 /* Keyboard accessibility */
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 ::selection{background:#d9c8b5;color:#252722}
+
+/* Featured project hierarchy */
+.project-featured-secondary{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}.project-featured-secondary .project-art{height:300px}.project-featured-secondary .project-content{padding:2px 1px}@media(max-width:760px){.project-featured-secondary{grid-template-columns:1fr;gap:22px}.project-featured-secondary .project-art{height:260px}}@media(max-width:520px){.project-featured-secondary .project-art{height:235px}}
