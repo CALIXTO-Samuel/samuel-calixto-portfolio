@@ -154,3 +154,10 @@ body{font-size:14px;line-height:1.75}
 .orbit-mark:after{transform:rotate(48deg);width:210px;height:76px}
 .orbit-mark span{font:28px var(--serif);letter-spacing:.12em;z-index:1}
 .orbit-mark small{font-size:7px;letter-spacing:.18em;z-index:1}
+
+/* Reserved circular profile-photo area */
+.hero-profile{display:flex;justify-content:flex-start;align-items:center;margin:0 0 28px}
+.profile-photo-placeholder{width:148px;height:148px;aspect-ratio:1;border-radius:50%;border:1px dashed #aaa99d;background:linear-gradient(145deg,#eeede7,#f8f7f3);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;color:#77796e}
+.profile-photo-initials{font-family:"DM Serif Display",Georgia,serif;font-size:42px;line-height:1;color:#9a9a8d;letter-spacing:-.06em}
+.profile-photo-caption{font-size:7px;letter-spacing:.16em;margin-top:9px}
+@media(max-width:680px){.hero-profile{margin-bottom:22px}.profile-photo-placeholder{width:118px;height:118px}.profile-photo-initials{font-size:35px}}
