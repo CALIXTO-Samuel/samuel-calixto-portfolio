@@ -177,3 +177,9 @@ body{font-size:14px;line-height:1.75}
 .profile-photo-initials{font-size:25px;color:#8a7968}
 @media(max-width:760px){.hero-title-row{gap:17px;margin:38px 0 25px}.hero-title-row h1{font-size:clamp(64px,12vw,92px)}.profile-photo-placeholder{width:64px;height:64px}.profile-photo-initials{font-size:21px}}
 @media(max-width:420px){.hero-title-row{gap:13px}.hero-title-row h1{font-size:clamp(56px,12vw,72px)}.profile-photo-placeholder{width:56px;height:56px}}
+
+/* Project technology labels: separate, readable chips */
+.stack-tags{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:0 0 19px;max-width:100%}
+.stack-tags span{display:inline-flex;align-items:center;justify-content:center;min-height:29px;padding:6px 11px;border:1px solid #d9d6cc;border-radius:5px;background:#f0efe9;color:#62665d;font-size:8px;font-weight:600;letter-spacing:.055em;line-height:1.35;white-space:normal}
+.project-content .stack-tags{margin-top:2px}
+@media(max-width:520px){.stack-tags{gap:7px;margin-bottom:17px}.stack-tags span{min-height:27px;padding:6px 9px;font-size:7px}}
