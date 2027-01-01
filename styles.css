@@ -161,3 +161,10 @@ body{font-size:14px;line-height:1.75}
 .profile-photo-initials{font-family:"DM Serif Display",Georgia,serif;font-size:42px;line-height:1;color:#9a9a8d;letter-spacing:-.06em}
 .profile-photo-caption{font-size:7px;letter-spacing:.16em;margin-top:9px}
 @media(max-width:680px){.hero-profile{margin-bottom:22px}.profile-photo-placeholder{width:118px;height:118px}.profile-photo-initials{font-size:35px}}
+
+.footer-tech{border-top:1px solid var(--line);padding:28px 0 25px;background:#eeede7}
+.footer-tech-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.footer-tech-inner .eyebrow{margin:0 0 7px}
+.footer-tech-note{font-size:10px;color:var(--muted);margin:0;line-height:1.6}
+.footer-tech-icons{display:block;width:min(100%,420px);height:auto;max-height:52px;object-fit:contain;object-position:right center}
+@media(max-width:680px){.footer-tech-inner{align-items:flex-start;flex-direction:column;gap:16px}.footer-tech-icons{width:min(100%,360px);object-position:left center}}
