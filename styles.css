@@ -183,3 +183,36 @@ body{font-size:14px;line-height:1.75}
 .stack-tags span{display:inline-flex;align-items:center;justify-content:center;min-height:29px;padding:6px 11px;border:1px solid #d9d6cc;border-radius:5px;background:#f0efe9;color:#62665d;font-size:8px;font-weight:600;letter-spacing:.055em;line-height:1.35;white-space:normal}
 .project-content .stack-tags{margin-top:2px}
 @media(max-width:520px){.stack-tags{gap:7px;margin-bottom:17px}.stack-tags span{min-height:27px;padding:6px 9px;font-size:7px}}
+
+/* Strong separation for technology labels on project cards */
+.project-content .stack-tags{
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:wrap !important;
+  align-items:center !important;
+  column-gap:10px !important;
+  row-gap:10px !important;
+  margin:14px 0 20px !important;
+}
+.project-content .stack-tags > span{
+  display:inline-flex !important;
+  flex:0 0 auto !important;
+  align-items:center !important;
+  justify-content:center !important;
+  margin:0 !important;
+  padding:8px 12px !important;
+  min-height:32px !important;
+  border:1px solid #d6d0c5 !important;
+  border-radius:5px !important;
+  background:#f1f0eb !important;
+  color:#55594f !important;
+  font-size:9px !important;
+  font-weight:600 !important;
+  line-height:1.25 !important;
+  letter-spacing:.035em !important;
+  white-space:nowrap !important;
+}
+@media(max-width:520px){
+  .project-content .stack-tags{column-gap:8px !important;row-gap:8px !important}
+  .project-content .stack-tags > span{padding:7px 10px !important;font-size:8px !important}
+}
