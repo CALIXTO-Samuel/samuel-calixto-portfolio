@@ -4,7 +4,7 @@ if(languageSwitch){
   languageSwitch.addEventListener("click",event=>{
     event.preventDefault();
     const target=document.documentElement.lang==="pt"?"en":"pt";
-    if(target==="en"){window.location.href="https://"+window.location.host+window.location.pathname+window.location.search+window.location.hash;return;}
+    if(target==="en"){history.back();return;}
     const source=window.location.href;
     window.location.href="https://translate.google.com/translate?sl=en&tl=pt&u="+encodeURIComponent(source);
   });
