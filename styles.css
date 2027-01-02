@@ -216,3 +216,23 @@ body{font-size:14px;line-height:1.75}
   .project-content .stack-tags{column-gap:8px !important;row-gap:8px !important}
   .project-content .stack-tags > span{padding:7px 10px !important;font-size:8px !important}
 }
+
+/* Added profile sections */
+.profile-detail-section{padding:94px 0}
+.profile-detail-section.wrap{width:min(1180px,calc(100% - 80px));margin:0 auto}
+.profile-detail-muted{background:#e9ebe5;border-block:1px solid #dce0d7}
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.detail-card{border:1px solid var(--line);background:#f8f8f3;padding:26px}
+.detail-kicker,.experience-date,.achievement-list article>span,.timeline-list article>span{font-size:8px;letter-spacing:.13em;color:var(--accent)}
+.detail-card h3,.experience-entry h3,.achievement-list h3,.timeline-list h3{font:400 23px/1.25 var(--serif);margin:18px 0 9px}
+.detail-card p,.experience-entry p,.achievement-list p,.timeline-list p{font-size:11px;line-height:1.9;color:var(--muted);margin:0}
+.experience-entry{display:grid;grid-template-columns:100px 1fr;gap:25px;border-top:1px solid var(--line);padding:23px 0}
+.experience-entry h3{margin:0 0 8px}
+.achievement-list,.timeline-list{border-top:1px solid var(--line)}
+.achievement-list article,.timeline-list article{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.achievement-list h3,.timeline-list h3{font-size:19px;margin:0 0 5px}
+.recognition-columns-single{grid-template-columns:minmax(0,620px)}
+.language-switch{font-size:9px!important;letter-spacing:.1em;border:1px solid var(--line);padding:8px 10px;color:var(--ink)!important}
+.language-switch span{color:var(--accent);margin-left:4px}
+@media(max-width:900px){.main-nav{gap:15px}.main-nav a{font-size:9px}}
+@media(max-width:680px){.profile-detail-section{padding:70px 0}.profile-detail-section.wrap{width:calc(100% - 40px)}.detail-grid{grid-template-columns:1fr}.experience-entry{grid-template-columns:55px 1fr;gap:15px}.achievement-list article,.timeline-list article{grid-template-columns:1fr;gap:8px}.language-switch{margin-left:auto;margin-right:10px}.header-link{display:none}}
