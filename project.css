@@ -13,3 +13,8 @@
 .case-item p{margin:0;font-size:10px}
 .case-label{font-size:8px;letter-spacing:.13em;color:var(--accent);margin:0 0 10px}
 @media(max-width:650px){.architecture{grid-template-columns:repeat(2,minmax(0,1fr))}.case-grid{grid-template-columns:1fr}}
+
+.project-header-actions{display:flex;align-items:center;gap:22px}
+.project-header-actions .language-switch{font:600 9px var(--sans);letter-spacing:.1em;border:1px solid var(--line);background:transparent;padding:8px 10px;color:var(--ink);cursor:pointer}
+.project-header-actions .language-switch:hover{border-color:var(--accent)}
+@media(max-width:520px){.project-header-actions{gap:12px}.project-header-actions>a{font-size:9px}}
