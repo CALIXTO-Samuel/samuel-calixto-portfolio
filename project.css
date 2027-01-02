@@ -18,3 +18,8 @@
 .project-header-actions .language-switch{font:600 9px var(--sans);letter-spacing:.1em;border:1px solid var(--line);background:transparent;padding:8px 10px;color:var(--ink);cursor:pointer}
 .project-header-actions .language-switch:hover{border-color:var(--accent)}
 @media(max-width:520px){.project-header-actions{gap:12px}.project-header-actions>a{font-size:9px}}
+
+.project-header-actions{display:flex;align-items:center;gap:22px}
+.project-header-actions .language-switch{font:600 9px var(--sans);letter-spacing:.1em;border:1px solid var(--line);background:transparent;padding:8px 10px;color:var(--ink);cursor:pointer}
+.project-header-actions .language-switch:hover{border-color:var(--accent)}
+@media(max-width:520px){.project-header-actions{gap:12px}.project-header-actions>a{font-size:9px}}
